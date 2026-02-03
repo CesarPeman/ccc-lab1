@@ -1,2 +1,6 @@
-project_name   = "team-name"
-vpc_cidr_block = "10.0.0.0/24"
+project_name   = "projecto1"
+vpc_cidr_block = "10.1.0.0/24"
+peer_vpc_id   = "vpc-07a7fe0baff44a747"
+peer_owner_id = "626223546484"
+instance_type = "t3.micro"
+peer_vpc_cidr = "10.0.0.0/24"
